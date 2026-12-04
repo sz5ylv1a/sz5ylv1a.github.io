@@ -7,18 +7,6 @@ h3 {
 	font-size: 1.3rem;
 	margin: 12px 0%;
 }
-/*h4 {
-	color: #00000080;
-	margin-top: 0%;
-	float: right;
-	text-align: right;
-	font-weight: 400;
-	font-style: italic;
-}
-h4 a:hover {
-	font-weight: 900;
-	text-decoration: underline;
-}*/
 .content a {
 	color: inherit;
 }
@@ -34,6 +22,18 @@ h4 a:hover {
 		color: #ffffff80;
 	}
 }*/
+
+/* for the responsive layout thingy */
+@media screen and (min-width:1356px) {
+	.content2 {
+		columns: 2;
+		margin: 12px 0;
+	}
+	#social {margin-top: 0%;}
+}
+@media screen and (max-width:824px) {
+	.lnk {width: 80%;}
+}
 
 .lnk {
 	font-weight: 500;
@@ -94,7 +94,7 @@ a.lnk {
 .lnk-yt:hover {background: #aa1816c0;}
 /* Twitch */
 .lnk-ttv {background: #8b41fac0;}
-.lnk.lnk-ttv:hover {background: #8b41fac0;}
+.lnk.lnk-ttv:hover {background: #6d23dcc0;}
 /* Odysee */
 .lnk-ody {background: #de0050c0;}
 .lnk-ody:hover {background: #ac001ec0;}
@@ -106,24 +106,24 @@ a.lnk {
 .lnk-ng {background: #fda238c0;}
 .lnk-ng:hover {background: #e97526c0;}
 /* Toyhou.se */
-.lnk-ths {background: #000000c0;}
-.lnk-ths:hover {background: #000000c0;}
+.lnk-ths {background: #3a3639c0;}
+.lnk-ths:hover {background: #1c181bc0;}
 /* Pixiv */
 .lnk-pxv {background: #148ef5c0;}
-.lnk-pxv:hover {background: #148ef5c0;}
+.lnk-pxv:hover {background: #0070d7c0;}
 
 /* Discord */
 .lnk-dc {background: #5865f2c0;}
-.lnk-dc:hover {background: #444fbfc0;}
+.lnk-dc:hover {background: #454fbfc0;}
 /* Steam */
-.lnk-stm {background: #5a96d0c0;}
-.lnk-stm:hover {background: #43729ec0;}
+.lnk-stm {background: #339ddac0;}
+.lnk-stm:hover {background: #157FBCc0;}
 /* GitHub */
-.lnk-gh {background: #0d1117c0;}
-.lnk-gh:hover {background: #010409c0;}
+.lnk-gh {background: #212830c0;}
+.lnk-gh:hover {background: #030a12c0;}
 /* Last.fm */
 .lnk-lfm {background: #d92323c0;}
-.lnk-lfm:hover {background: #d92323c0;}
+.lnk-lfm:hover {background: #bb0505c0;}
 
 /* Ko-fi */
 .lnk-kfi {background: #ff5f5fc0;}
