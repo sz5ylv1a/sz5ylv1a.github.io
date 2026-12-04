@@ -1,5 +1,12 @@
 @import "style.min.css";
 
+body {
+	text-align: center;
+}
+h3 {
+	font-size: 1.3rem;
+	margin: 12px 0%;
+}
 /*h4 {
 	color: #00000080;
 	margin-top: 0%;
@@ -70,78 +77,54 @@ a.lnk {
 	margin-right: 8px;
 	margin-top: -5px;
 	height: 32px;
+	scale: 0.9;
 }
 .lnk i {
 	font-weight: 400;
 	margin-right: 6px;
 }
 /* Bluesky */
-.lnk1 {
-	background-color: #0085ffc0;
-}
-.lnk1:hover {
-	background-color: #0062dcc0;
-}
+.lnk-bsky {background: #0085ffc0;}
+.lnk-bsky:hover {background: #0062dcc0;}
 /* Mastodon */
-.lnk2 {
-	background-color: #595affc0;
-}
-.lnk2:hover {
-	background-color: #2728cdc0;
-}
+.lnk-mstd {background: #595affc0;}
+.lnk-mstd:hover {background: #2728cdc0;}
 /* YouTube */
-.lnk3 {
-	background-color: #dd1f1dc0;
-}
-.lnk3:hover {
-	background-color: #aa1816c0;
-}
+.lnk-yt {background: #dd1f1dc0;}
+.lnk-yt:hover {background: #aa1816c0;}
+/* Twitch */
+.lnk-ttv {background: #8b41fac0;}
+.lnk.lnk-ttv:hover {background: #8b41fac0;}
 /* Odysee */
-.lnk4 {
-	background-color: #de0050c0;
-}
-.lnk4:hover {
-	background-color: #ac001ec0;
-}
+.lnk-ody {background: #de0050c0;}
+.lnk-ody:hover {background: #ac001ec0;}
+
 /* DeviantArt */
-.lnk5 {
-	background-color: #00e59bc0;
-}
-.lnk5:hover {
-	background-color: #00b279c0;
-}
+.lnk-da {background: #00e59bc0;}
+.lnk-da:hover {background: #00b279c0;}
 /* Newgrounds */
-.lnk6 {
-	background-color: #fda238c0;
-}
-.lnk6:hover {
-	background-color: #e97526c0;
-}
+.lnk-ng {background: #fda238c0;}
+.lnk-ng:hover {background: #e97526c0;}
+/* Toyhou.se */
+.lnk-ths {background: #000000c0;}
+.lnk-ths:hover {background: #000000c0;}
+/* Pixiv */
+.lnk-pxv {background: #148ef5c0;}
+.lnk-pxv:hover {background: #148ef5c0;}
+
 /* Discord */
-.lnk7 {
-	background-color: #5865f2c0;
-}
-.lnk7:hover {
-	background-color: #444fbfc0;
-}
+.lnk-dc {background: #5865f2c0;}
+.lnk-dc:hover {background: #444fbfc0;}
 /* Steam */
-.lnk8 {
-	background-color: #5a96d0c0;
-}
-.lnk8:hover {
-	background-color: #43729ec0;
-}
+.lnk-stm {background: #5a96d0c0;}
+.lnk-stm:hover {background: #43729ec0;}
 /* GitHub */
-.lnk9 {
-	background-color: #0d1117c0;
-}
-.lnk9:hover {
-	background-color: #010409c0;
-}
+.lnk-gh {background: #0d1117c0;}
+.lnk-gh:hover {background: #010409c0;}
+/* Last.fm */
+.lnk-lfm {background: #d92323c0;}
+.lnk-lfm:hover {background: #d92323c0;}
+
 /* Ko-fi */
-.lnk10 {
-	background-color: #ff5f5fc0;
-}
-.lnk10:hover {
-	background-color: #c42b2bc0;
-}
+.lnk-kfi {background: #ff5f5fc0;}
+.lnk-kfi:hover {background: #c42b2bc0;}

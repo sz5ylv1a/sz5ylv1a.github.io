@@ -15,17 +15,17 @@ try {
 					<a href="/">Home</a>
 					<a href="/about.html">About Me</a>
 					<a href="/projects.html">Projects</a>
-					<a class="droplastoption" href="/socials.html">Socials</a>
+					<a class="droplastoption" href="/links.html">Links</a>
 				</div>
 			</li>
 			<!-- <li class="darkbtn"><button onclick="darkMode()" class="btn darktoggle"><i class="fa-solid fa-moon"></i></button></li> -->
-			<li class="desknav"><a href="/socials.html" style="margin-right:0%">Socials</a></li>
+			<li class="desknav"><a href="/links.html" style="margin-right:0%">Links</a></li>
 			<li class="desknav"><a href="/projects.html">Projects</a></li>
 			<li class="desknav"><a href="/about.html">About Me</a></li>
 			<li class="desknav"><a href="/">Home</a></li>
 		</ul>
 	</nav>`;
-	footer.innerHTML = `<div class="currentver"><a href="/changelog.html">v0.2.3.1</a> &bull; Last updated: <time datetime="2026-11-06">2026/11/06</time> &bull; <a href="https://github.com/sz5ylv1a/sz5ylv1a.github.io" target="_blank">Source Code</a></div>
+	footer.innerHTML = `<div class="currentver"><a href="/changelog.html">v0.2.4</a> &bull; Last updated: <time datetime="2026-12-04">2026/12/04</time> &bull; <a href="https://github.com/sz5ylv1a/sz5ylv1a.github.io" target="_blank">Source Code</a></div>
 	<div class="fakecrdate">sz5ylv1a &copy; 2017-2026</div>`;
 } catch (e) {
 	console.error(e);

@@ -1,0 +1,1 @@
+Icons are provided by [Simple Icons](https://simpleicons.org/), except for **Ko-fi** and **Toyhou.se** cuz I couldn't find them elsewhere.
