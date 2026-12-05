@@ -6,7 +6,6 @@ async function fetchAndSpawn(file, output, cookie) {
 	try {
 		const response = await fetch(file,{method:'GET'}).then((r) => { return [r.ok, r.status, r.text()]; });
 		if (response[0]) {
-			// console.log("Fetched", file);
 			response[2].then(v => {
 				output.innerHTML = v;
 				localStorage.setItem(cookie, `${v}`.replaceAll("\n","").replaceAll("\t",""));
