@@ -2,34 +2,39 @@
 const header = document.querySelector("header"),
 footer = document.querySelector("footer")
 
-try {
-	header.innerHTML = `
-	<nav>
-		<ul>
-			<li class="logo" style="float:left"><a href="/">
-			<img src="/res/img/placeholder-logo.png" alt="sz5ylv1a" height="40" type="img/png">
-			</a></li>
-			<li class="drop">
-			<button onclick="_dropDown()" class="btn dropbtn">&#9776;</button>
-				<div id="droppp" class="dropmenu">
-					<a href="/">Home</a>
-					<a href="/about.html">About Me</a>
-					<a href="/projects.html">Projects</a>
-					<a class="droplastoption" href="/links.html">Links</a>
-				</div>
-			</li>
-			<!-- <li class="darkbtn"><button onclick="darkMode()" class="btn darktoggle"><i class="fa-solid fa-moon"></i></button></li> -->
-			<li class="desknav"><a href="/links.html" style="margin-right:0%">Links</a></li>
-			<li class="desknav"><a href="/projects.html">Projects</a></li>
-			<li class="desknav"><a href="/about.html">About Me</a></li>
-			<li class="desknav"><a href="/">Home</a></li>
-		</ul>
-	</nav>`;
-	footer.innerHTML = `<div class="currentver"><a href="/changelog.html">v0.2.4</a> &bull; Last updated: <time datetime="2026-12-04">2026/12/04</time> &bull; <a href="https://github.com/sz5ylv1a/sz5ylv1a.github.io" target="_blank">Source Code</a></div>
-	<div class="fakecrdate">sz5ylv1a &copy; 2017-2026</div>`;
-} catch (e) {
-	console.error(e);
+async function fetchAndSpawn(file, output, cookie) {
+	try {
+		const response = await fetch(file,{method:'GET'}).then((r) => { return [r.ok, r.status, r.text()]; });
+		if (response[0]) {
+			// console.log("Fetched", file);
+			response[2].then(v => {
+				output.innerHTML = v;
+				localStorage.setItem(cookie, `${v}`.replaceAll("\n","").replaceAll("\t",""));
+				// console.debug(`This is in the cookie "${cookie}":\n`, localStorage.getItem(cookie));
+			}).catch(e => {
+				throw new Error(e);
+			});
+		} else { throw new Error(`HTTP Error! (${response[1]})`);}
+	} catch (e) {
+		console.error(e);
+	}
 }
+async function spawnElement(f, t, c) {
+	try {
+		const ls = localStorage.getItem(c);
+		if (ls !== null) {
+			t.innerHTML = ls;
+			fetchAndSpawn(f, t, c);
+		} else {
+			fetchAndSpawn(f, t, c);
+		}
+	} catch (e) {
+		console.error(e);
+	}
+}
+spawnElement("./res/cmp/header.html", header, "page_header");
+spawnElement("./res/cmp/footer.html", footer, "page_footer");
+
 
 // mobile dropdown menu
 function _dropDown() {
