@@ -15,7 +15,7 @@
 }
 code, kbd {
 	font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "Lucida Console", "Courier New", Courier, monospace;
-	font-size: 0.9rem;
+	font-size: .9rem;
 	background-color: #ffffff80;
 	border: 1px solid #ffffff60;
 	border-radius: 4px;
@@ -154,6 +154,12 @@ details summary {
 	max-height: 31px;
 }
 
+/* this is just to make the text in brackets after the sentence smaller without much code */
+.afterbrackets {
+	font-size: .7rem;
+	color: rgba(0,0,0,.65);
+}
+
 /* dark mode! :D */
 /*will be enabled later once I figure out a way to not force it to be auto */
 /*@media (prefers-color-scheme: dark) {
@@ -234,7 +240,9 @@ details summary {
 .droplastoption {
 	border-radius: 0 0 0 10px;
 }
-.show {display:block;}
+.show {
+	display: block;
+}
 
 footer {
 	display: flex;

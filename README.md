@@ -11,6 +11,7 @@ These are files that hold together my website, and also hosted here *(for now at
 - [ ] Move images, audio and videos to a CDN
 - [ ] Move away from GitHub for hosting the site and its code
 - [ ] Make Discord username be a copy and paste instead of an URI cuz it apparently doesn't work on mobile
+- [ ] Make changelog date formats change dynamically based on your browser settings
 - [ ] Randomize art and images in the About page every refresh
 - [x] ~~Get a proper domain for this website~~
 - [x] ~~Revamp social links entirely and expand upon it~~ 
