@@ -15,7 +15,7 @@
 	<meta property="og:image" content="https://sz5ylv1a.xyz/favicon.png" />
 	<meta property="og:image:height" content="128" />
 	<meta property="og:type" content="website" />
-	<link rel="stylesheet" href="links.min.css" />
+	<link rel="stylesheet" href="links.css" />
 </head>
 <body>
 	<header></header>
@@ -27,7 +27,7 @@
 				<h3 id="social">Social Media</h3>
 				<a href="https://bsky.app/profile/sz5ylv1a.xyz" class="lnk-bsky lnk"><img src="res/img/icons/bluesky.svg" alt="Bluesky logo">Bluesky</a>
 				<a rel="me" href="https://meow.social/@sz5ylv1a" class="lnk-mstd lnk"><img src="res/img/icons/mastodon.svg" alt="Mastodon logo">Mastodon</a>
-				<a href="https://www.youtube.com/c/sz5ylv1a" class="lnk-yt lnk"><img src="res/img/icons/youtube.svg" alt="YouTube logo">YouTube</a>
+				<a href="https://www.youtube.com/@sz5ylv1a" class="lnk-yt lnk"><img src="res/img/icons/youtube.svg" alt="YouTube logo">YouTube</a>
 				<a href="https://www.twitch.tv/sz5ylv1a" class="lnk-ttv lnk"><img src="res/img/icons/twitch.svg" alt="Twitch logo">Twitch</a>
 				<!--<a href="https://odysee.com/@sz5ylv1a:4" class="lnk-ody lnk"><i class="fa-brands fa-odysee fa-lg"></i>Odysee</a>-->
 				<h3 id="art">Art sites</h3>
@@ -38,7 +38,8 @@
 			</div>
 			<div class="content2-h2">
 				<h3 id="misc">Miscellaneous</h3>
-				<a href="discord://-/users/842820767699042395" class="lnk-dc lnk"><img src="res/img/icons/discord.svg" alt="Discord logo">Discord</a>
+				<button type="button" onclick="copyDiscord()" class="lnk-dc lnk"><img src="res/img/icons/discord.svg" alt="Discord logo"><span id="dc-cpy-msg">Discord</span></button>
+				<!--<a href="discord://-/users/842820767699042395" class="lnk-dc lnk"><img src="res/img/icons/discord.svg" alt="Discord logo">Discord</a>-->
 				<a href="https://steamcommunity.com/id/sz5ylv1a/" class="lnk-stm lnk"><img src="res/img/icons/steam.svg" alt="Steam logo">Steam</a>
 				<a href="https://github.com/sz5ylv1a" class="lnk-gh lnk"><img src="res/img/icons/github.svg" alt="GitHub logo">GitHub</a>
 				<a href="https://www.last.fm/user/sz5ylv1a" class="lnk-lfm lnk"><img src="res/img/icons/lastfm.svg" alt="Last.fm logo">Last.fm</a>
@@ -46,10 +47,22 @@
 				<a href="https://ko-fi.com/sz5ylv1a" class="lnk-kfi lnk"><img src="res/img/icons/kofi.png" alt="Ko-fi logo" style="scale:1;">Ko-fi</a>
 			</div>
 		</div>
-		<p class="socials-note">Note: Clicking on the link for Discord will open Discord with my profile appearing instead of copying the username or inviting you to a server like everyone else does.<br>However, this does not work on mobile for some reason, so for now I'll just put my Discord username here: <code style="font-size:inherit;">sz5ylv1a</code></p>
+		<!--<p class="socials-note">Note: Clicking on the link for Discord will open Discord with my profile appearing instead of copying the username or inviting you to a server like everyone else does.<br>However, this does not work on mobile for some reason, so for now I'll just put my Discord username here: <code style="font-size:inherit;">sz5ylv1a</code></p>-->
 		<p class="socials-note">Also, this should go without saying, but all the things you see here are all I use. <em>(unless I forgot to put anything else)</em><br><strong>I don't use Instagram, nor TikTok, and anyone else there claiming to be me are NOT ME!!</strong> If you notice such case of someone pretending to be me or looks like me, ask me in DMs first!</p>
 	</div>
 	<footer></footer>
 	<script src="script.min.js" async></script>
+	<script>
+		async function copyDiscord() {
+			try {
+				const d = document.getElementById("dc-cpy-msg");
+				navigator.clipboard.writeText("sz5ylv1a");
+				d.innerHTML = "Copied!";
+				await setTimeout(() => {d.innerHTML = "Discord";}, 1000);
+			} catch (e) {
+				console.error(e);
+			}
+		}
+	</script>
 </body>
 </html>

@@ -38,6 +38,7 @@ h3 {
 .lnk {
 	font-weight: 500;
 	font-size: 1.2rem;
+	font-family: inherit;
 	padding: 12px;
 	margin: 0% 5px 10px 5px;
 	display: inline-block;
@@ -50,6 +51,7 @@ h3 {
 	transition-property: color background scale opacity;
 	box-shadow: 0 3px 5px #00000060;
 	backdrop-filter: blur(12px);
+	color: #fff;
 }
 .lnk::after{
 	content: "";
@@ -64,6 +66,10 @@ h3 {
 }
 a.lnk {
 	color: #fff;
+}
+button.lnk {
+	height: 46px;
+	cursor: pointer;
 }
 .lnk:hover {
 	scale: 1.1;
