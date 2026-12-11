@@ -33,6 +33,7 @@ h3 {
 }
 @media screen and (max-width:824px) {
 	.lnk {width: 80%;}
+	button.lnk {width: calc(80% + 24px);}
 }
 
 .lnk {
