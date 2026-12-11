@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap');
 
 :root {
+	--monospace-font: "JetBrains Mono", "Cascadia Mono", Consolas, "Lucida Console", "Courier New", Courier, monospace;
 	font-family: Asap, Arial, Helvetica, sans-serif, "Noto Color Emoji", "Noto Emoji";
 	/*background: rgb(10,60,37) linear-gradient(180deg, rgb(4,21,13) 0%, rgb(10,60,37) 100%) no-repeat center fixed;*/
 	background: #a8d7be image-set(
@@ -14,12 +15,17 @@
 	font-size: 1rem;
 }
 code, kbd {
-	font-family: "JetBrains Mono", "Cascadia Mono", Consolas, "Lucida Console", "Courier New", Courier, monospace;
+	font-family: var(--monospace-font);
 	font-size: .9rem;
 	background-color: #ffffff80;
 	border: 1px solid #ffffff60;
 	border-radius: 4px;
 	padding: 0 4px;
+}
+textarea {
+	font-family: var(--monospace-font);
+	font-size: .8rem;
+	vertical-align: top;
 }
 html {
 	min-height: 100%;
