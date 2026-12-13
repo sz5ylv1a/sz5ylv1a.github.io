@@ -1,4 +1,8 @@
 # [The sz5ylv1a Website!](https://sz5ylv1a.xyz)
+![GitHub License](https://img.shields.io/github/license/sz5ylv1a/sz5ylv1a.github.io?style=for-the-badge)
+![GitHub Release](https://img.shields.io/github/v/release/sz5ylv1a/sz5ylv1a.github.io?style=for-the-badge&color=blue)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/sz5ylv1a/sz5ylv1a.github.io/deploy.yml?style=for-the-badge)
+
 These are files that hold together my website, and also hosted here *(for now at least)*
 
 <sub>rest in peace sz5ylv1a.tk domain, we will miss you :(</sub>
@@ -12,6 +16,7 @@ These are files that hold together my website, and also hosted here *(for now at
 - [ ] Move away from GitHub for hosting the site and its code
 - [ ] Make changelog date formats change dynamically based on your browser settings
 - [ ] Randomize art and images in the About page every refresh
+- [ ] Make a proper implementation of the hardest demons page
 - [ ] Add a `noscript` portion to every page
 - [x] ~~Make Discord username be a copy and paste instead of an URI cuz it apparently doesn't work on mobile~~
 - [x] ~~Get a proper domain for this website~~
