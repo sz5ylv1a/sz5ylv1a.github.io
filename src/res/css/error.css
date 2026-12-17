@@ -1,4 +1,4 @@
-@import url("../style.min.css");
+@import "style.min.css";
 
 :root {
 	background: #260200 url("../res/img/errorbg-1080.webp") no-repeat center fixed;

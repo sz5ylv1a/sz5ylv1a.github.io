@@ -5,8 +5,8 @@
 	font-family: Asap, Arial, Helvetica, sans-serif, "Noto Color Emoji", "Noto Emoji";
 	/*background: rgb(10,60,37) linear-gradient(180deg, rgb(4,21,13) 0%, rgb(10,60,37) 100%) no-repeat center fixed;*/
 	background: #a8d7be image-set(
-		"/res/img/bg-1080.webp" 1x,
-		"/res/img/bg-2160.webp" 2x
+		"./res/img/bg-1080.webp" 1x,
+		"./res/img/bg-2160.webp" 2x
 	) no-repeat center fixed;
 	background-size: cover;
 	color: white;
@@ -35,15 +35,27 @@ a {
 	color: #fff;
 	text-decoration: none;
 }
-a:hover {
+a :hover {
 	color: #ddd;
 }
-a:active {
+a :active {
 	color: #aaa;
 }
 h2 {
 	margin-top: 0;
 	margin-bottom: 16px;
+}
+/* it's in a class instead of using the element itself because of uBlock Origin's weird design decision of
+turning it into a span element with an obfuscated class name that changes every refresh */
+.noscript {
+	display: block;
+	text-align: center;
+	padding: 16px;
+	margin-bottom: 8px;
+	font-size: 1.25rem;
+	background: #600000 linear-gradient(0deg, #600000 0%, #a00000 100%);
+	border-bottom: 2px solid #800000;
+	box-shadow: 0 3px 5px #00000060;
 }
 
 body {

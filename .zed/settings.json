@@ -1,0 +1,8 @@
+// For a full list of overridable settings, and general information on folder-specific settings,
+// see the documentation: https://zed.dev/docs/configuring-zed#settings-files
+{
+	"ensure_final_newline_on_save": false,
+	"line_ending": "enforce_lf",
+	"hard_tabs": true,
+	"language_servers": ["!eslint", "!tailwindcss-language-server", "biome", "..."]
+}

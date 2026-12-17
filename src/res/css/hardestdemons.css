@@ -1,0 +1,15 @@
+@import "style.min.css";
+table {
+	border-spacing: 0px;
+	border-collapse: collapse;
+	overflow: scroll;
+	box-shadow: inherit;
+}
+table, thead {border:2px solid #000;}
+thead {background-color:#002000a0;color:#fff}
+tbody {background-color: #ffffffa0;}
+tr:nth-child(even) {background-color: #ffffff80;}
+th, td {border:1px solid #202020;padding:8px 10px;}
+.numbers-only {font-family:var(--monospace-font);font-size:.9rem;text-align:right;}
+a:hover {text-decoration:underline;}
+@media screen and (max-width:824px) {table{width:100%;}}
