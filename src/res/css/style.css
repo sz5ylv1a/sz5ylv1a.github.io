@@ -147,8 +147,7 @@ video, audio {
 }
 hr {
 	border-top: 1px solid #000;
-	border-image: linear-gradient(90deg, #0000 0%, #000 40%, #000 60%, #0000 100%);
-	border-image-slice: 1;
+	border-image: linear-gradient(90deg, #0000 0%, #000 40%, #000 60%, #0000 100%) 1;
 	border-bottom: none;
 }
 hr.majordiv {
