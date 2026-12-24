@@ -1,0 +1,10 @@
+:root {
+	background: #a8bed7 image-set(
+		"../img/bg/xmas-1080.webp" 1x,
+		"../img/bg/xmas-2160.webp" 2x
+	) center no-repeat fixed;
+	background-size: cover;
+	scrollbar-color: rgb(10,37,60) rgb(4,13,21);
+}
+nav li a:hover {color: #bbc;}
+nav li a:active {color: #aad;}

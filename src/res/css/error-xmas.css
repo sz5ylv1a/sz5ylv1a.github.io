@@ -1,0 +1,7 @@
+:root {
+	background: #260200 image-set(
+		"../img/bg/xmas-error-1080.webp" 1x,
+		"../img/bg/xmas-error-2160.webp" 2x
+	) center no-repeat fixed;
+	background-size: cover;
+}

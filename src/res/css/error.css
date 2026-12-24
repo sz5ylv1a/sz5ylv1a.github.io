@@ -1,7 +1,7 @@
 @import "style.min.css";
 
 :root {
-	background: #260200 url("../img/errorbg-1080.webp") no-repeat center fixed;
+	background: #260200 url("../img/bg/error-1080.webp") center no-repeat fixed;
 	background-size: cover;
 	scrollbar-color: #720003 #260200;
 }
@@ -15,3 +15,5 @@ h2 {
 	text-align: center
 }
 p {margin-bottom:0;}
+nav li a:hover {color: #cbb;}
+nav li a:active {color: #daa;}

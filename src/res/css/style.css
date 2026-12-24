@@ -1,13 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-	--monospace-font: "JetBrains Mono", "Cascadia Mono", Consolas, "Lucida Console", "Courier New", Courier, monospace;
-	font-family: Asap, Arial, Helvetica, sans-serif, "Noto Color Emoji", "Noto Emoji";
-	/*background: rgb(10,60,37) linear-gradient(180deg, rgb(4,21,13) 0%, rgb(10,60,37) 100%) no-repeat center fixed;*/
+	--monospace-font: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+	font-family: Asap, Roboto, sans-serif, "Noto Color Emoji", "Noto Emoji";
 	background: #a8d7be image-set(
-		"../img/bg-1080.webp" 1x,
-		"../img/bg-2160.webp" 2x
-	) no-repeat center fixed;
+		"../img/bg/main-1080.webp" 1x,
+		"../img/bg/main-2160.webp" 2x
+	) center no-repeat fixed;
 	background-size: cover;
 	color: white;
 	scrollbar-color: rgb(10,60,37) rgb(4,21,13);
@@ -35,12 +34,8 @@ a {
 	color: #fff;
 	text-decoration: none;
 }
-a :hover {
-	color: #ddd;
-}
-a :active {
-	color: #aaa;
-}
+a :hover {color:#ddd;}
+a :active {color:#aaa;}
 h2 {
 	margin-top: 0;
 	margin-bottom: 16px;
@@ -82,9 +77,7 @@ nav ul {
 	font-weight: 500;
 	width: calc(87.5% + 15px);
 }
-nav li {
-	float: right;
-}
+nav li {float:right;}
 nav li a {
 	display: block;
 	color: #fff;
@@ -93,17 +86,18 @@ nav li a {
 	margin: 0% 20px;
 	text-decoration: none;
 	text-shadow: 0 3px 5px #000000a0;
-	transition: ease-out 0.25s color;
+	transition: ease-out .25s color;
 }
-nav li a:hover {
-	color: #bcb;
-}
-nav li a:active {
-	color: #ada;
-	transition: none;
-}
-video, audio {
-	border-radius: 10px;
+nav li a:hover {color:#bcb;}
+nav li a:active {color:#ada;transition: none;}
+video, audio {border-radius:10px;}
+textarea {
+	font-size: .6rem;
+	background-color: #ffffffa0;
+	color: #000;
+	border: 1px solid #ffffffa0;
+	scrollbar-color: #000 transparent;
+	border-radius: 0%;
 }
 
 .logo a {
@@ -139,23 +133,15 @@ video, audio {
 	min-height: 100%;
 	position: relative;
 }
-.content a {
-	color: #000;
-}
-.content a:hover {
-	font-weight: 500;
-}
+.content a {color: #000;}
+.content a:hover {font-weight: 500;}
 hr {
 	border-top: 1px solid #000;
 	border-image: linear-gradient(90deg, #0000 0%, #000 40%, #000 60%, #0000 100%) 1;
 	border-bottom: none;
 }
-hr.majordiv {
-	border-top: 2px solid #000;
-}
-video {
-	background-color: #fff;
-}
+hr.majordiv {border-top: 2px solid #000;}
+video {background-color: #fff;}
 video, audio {
 	margin-top: 5px;
 	box-shadow: 0 3px 5px #00000060;
@@ -208,7 +194,7 @@ details summary {
 	padding: 22px 20px;
 	text-decoration: none;
 	text-shadow: 0 3px 5px #000;
-	transition: ease-out 0.25s color;
+	transition: ease-out .25s color;
 	font-family: inherit;
 	font-size: inherit;
 	background-color: inherit;
@@ -244,7 +230,7 @@ details summary {
 	display: block;
 	text-align: right;
 	text-shadow: none;
-	transition: background 250ms ease-out;
+	transition: background .25s ease-out;
 	margin: 0%;
 }
 .dropmenu a:hover {
@@ -256,12 +242,8 @@ details summary {
 	color: #000;
 	transition: none;
 }
-.droplastoption {
-	border-radius: 0 0 0 10px;
-}
-.show {
-	display: block;
-}
+.droplastoption {border-radius:0 0 0 10px;}
+.show {display:block;}
 
 footer {
 	display: flex;
@@ -284,32 +266,12 @@ footer {
 
 /* optimizations for mobile view and screens that aren't as wide */
 @media screen and (max-width:824px) {
-	.dropbtn {
-		display: block;
-	}
-	.desknav {
-		display: none;
-	}
-	.content {
-		width: initial;
-		margin: 0;
-		border-radius: 0;
-	}
-	video {
-		max-width: 100%;
-	}
-	nav ul {
-		width: 95%;
-	}
-	footer {
-		display: initial;
-		text-align: center;
-	}
-	.currentver {
-		margin: 15px 0;
-	}
-	.fakecrdate {
-		text-align: center;
-		margin: 15px 0;
-	}
+	.dropbtn {display:block;}
+	.desknav {display:none;}
+	.content {width:initial;margin:0;border-radius:0;}
+	video {max-width:100%;}
+	nav ul {width:95%;}
+	footer {display:initial;text-align:center;}
+	.currentver {margin:15px 0;}
+	.fakecrdate {text-align:center;margin:15px 0;}
 }
