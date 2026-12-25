@@ -5,8 +5,9 @@ function matchRegExp(txt,ptrn) {
 
 try {
 	const date = new Date(), link = document.createElement('link');
-	if (date.getMonth() === 11) {
-		link.rel = "stylesheet";
+	link.rel = "stylesheet";
+	// xmas theme - trigger between December 1st and January 7th
+	if (date.getMonth() === 11 || (date.getMonth() === 0 && date.getDate() < 8)) {
 		if (matchRegExp(window.location.href,".*error.*")) {
 			link.href = "/res/css/error-xmas.css";}
 		else {link.href = "/res/css/xmas.css";}

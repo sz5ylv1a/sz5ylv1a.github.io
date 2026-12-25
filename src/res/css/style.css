@@ -69,6 +69,8 @@ header {
 	z-index: 100;
 }
 nav ul {
+	display: flex;
+	justify-content: space-between;
 	list-style-type: none;
 	margin: auto;
 	padding: 0%;
@@ -77,20 +79,27 @@ nav ul {
 	font-weight: 500;
 	width: calc(87.5% + 15px);
 }
-nav li {float:right;}
-nav li a {
+nav li {float:left;}
+nav li a, nav li button {
 	display: block;
 	color: #fff;
 	text-align: center;
-	padding: 25px 0%;
-	margin: 0% 20px;
+	padding: 25px 0;
+	margin-left: 30px;
 	text-decoration: none;
 	text-shadow: 0 3px 5px #000000a0;
 	transition: ease-out .25s color;
 }
-nav li a:hover {color:#bcb;}
-nav li a:active {color:#ada;transition: none;}
-video, audio {border-radius:10px;}
+nav li a:hover, nav li button:hover {color:#bcb;}
+nav li a:active, nav li button:active {color:#ada;transition: none;}
+.darkbtn button {
+	padding: 25px 0;
+	margin-left: 30px;
+	filter: drop-shadow(0 3px 5px #000000a0);
+}
+#darkmodeimg {
+	vertical-align: -2px;
+}
 textarea {
 	font-size: .6rem;
 	background-color: #ffffffa0;
@@ -99,6 +108,7 @@ textarea {
 	scrollbar-color: #000 transparent;
 	border-radius: 0%;
 }
+video, audio {border-radius:10px;}
 
 .logo a {
 	font-size: 1.5rem;
@@ -158,6 +168,11 @@ details summary {
 	max-width: 88px;
 	max-height: 31px;
 }
+.web-buttons div {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 4px;
+}
 
 /* this is just to make the text in brackets after the sentence smaller without much code */
 .afterbrackets {
@@ -191,7 +206,8 @@ details summary {
 	display: block;
 	color: #fff;
 	text-align: center;
-	padding: 22px 20px;
+	padding: 22px 0 22px 40px;
+	margin: 0;
 	text-decoration: none;
 	text-shadow: 0 3px 5px #000;
 	transition: ease-out .25s color;
@@ -204,12 +220,7 @@ details summary {
 	color: #bcb;
 	cursor: pointer;
 }
-.darkbtn button {
-	padding: 25px 25px;
-}
-.dropbtn {
-	display: none;
-}
+.dropbtn {display: none;}
 .dropmenu {
 	display: none;
 	position: absolute;
@@ -231,7 +242,7 @@ details summary {
 	text-align: right;
 	text-shadow: none;
 	transition: background .25s ease-out;
-	margin: 0%;
+	margin: 0;
 }
 .dropmenu a:hover {
 	background: linear-gradient(180deg, #eeffeea0 0%, #dfffdf40 35%, #dfffdf40 65%, #ccffcca0 100%);
@@ -242,7 +253,7 @@ details summary {
 	color: #000;
 	transition: none;
 }
-.droplastoption {border-radius:0 0 0 10px;}
+.dropmenu a:last-child {border-radius: 0 0 0 10px;}
 .show {display:block;}
 
 footer {
@@ -255,11 +266,14 @@ footer {
 	text-shadow: 0 2px 3px #000;
 }
 .currentver {
-	display: block;
+	display: inline-flex;
 	margin: 15px 0 15px -15px;
 }
+.currentver span::before, .currentver span::after {
+	content: "•";
+	padding: 4px;
+}
 .fakecrdate {
-	display: block;
 	margin: 15px -15px 15px 0;
 	text-align: right;
 }
@@ -272,6 +286,6 @@ footer {
 	video {max-width:100%;}
 	nav ul {width:95%;}
 	footer {display:initial;text-align:center;}
-	.currentver {margin:15px 0;}
+	.currentver {text-align:center;margin:15px 0 0 0;width:100%;justify-content:center;}
 	.fakecrdate {text-align:center;margin:15px 0;}
 }
