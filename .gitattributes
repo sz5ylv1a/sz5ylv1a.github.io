@@ -1,1 +1,4 @@
 * text=auto eol=lf
+# these below are only here as a syntax highlighting fix
+.vscode/*.json	linguist-language=JSON-with-Comments
+.zed/*.json		linguist-language=JSON-with-Comments
