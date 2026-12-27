@@ -26,20 +26,13 @@ textarea {
 	font-size: .8rem;
 	vertical-align: top;
 }
-html {
-	min-height: 100%;
-	position: relative;
-}
 a {
 	color: #fff;
 	text-decoration: none;
 }
 a :hover {color:#ddd;}
 a :active {color:#aaa;}
-h2 {
-	margin-top: 0;
-	margin-bottom: 16px;
-}
+h2 {margin: 0 0 16px 0;text-align: left;}
 /* it's in a class instead of using the element itself because of uBlock Origin's weird design decision of
 turning it into a span element with an obfuscated class name that changes every refresh */
 .noscript {
@@ -55,6 +48,7 @@ turning it into a span element with an obfuscated class name that changes every 
 
 body {
 	margin: auto;
+	min-height: 100vh;
 	text-align: justify;
 	background: transparent;
 	z-index: 1;
@@ -179,27 +173,6 @@ details summary {
 	font-size: .7rem;
 	color: rgba(0,0,0,.65);
 }
-
-/* dark mode! :D */
-/*will be enabled later once I figure out a way to not force it to be auto */
-/*@media (prefers-color-scheme: dark) {
-	code, kbd {
-		background-color: #00000080;
-	}
-	.content {
-		background-color: #10101080;
-		color: #fff;
-	}
-	.content a {
-		color: #fff;
-	}
-	.content a:hover {
-		color: #ccc;
-	}
-	hr, hr.majordiv {
-		border-color: #fff;
-	}
-}*/
 
 /* mobile layout handling */
 .btn {
