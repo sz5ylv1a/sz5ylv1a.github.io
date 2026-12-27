@@ -1,15 +1,9 @@
 @import "style.min.css";
 
-body {
-	text-align: center;
-}
-h3 {
-	font-size: 1.3rem;
-	margin: 12px 0%;
-}
-.content a {
-	color: inherit;
-}
+body {text-align:center;}
+h2 {text-align:left;}
+h3 {font-size:1.3rem;margin: 12px 0%;}
+.content a {color:inherit;}
 .socials-note {
 	margin: 1em 0 0 0;
 	font-style: italic;
@@ -22,19 +16,6 @@ h3 {
 		color: #ffffff80;
 	}
 }*/
-
-/* for the responsive layout thingy */
-@media screen and (min-width:1356px) {
-	.content2 {
-		columns: 2;
-		margin: 12px 0;
-	}
-	#social {margin-top: 0%;}
-}
-@media screen and (max-width:824px) {
-	.lnk {width: 80%;}
-	button.lnk {width: calc(80% + 24px);}
-}
 
 .lnk {
 	font-weight: 500;
@@ -90,6 +71,11 @@ button.lnk {
 	font-weight: 400;
 	margin-right: 6px;
 }
+.lnk-btns {
+	display: inline-flex;
+	flex-wrap: wrap;
+}
+
 /* Bluesky */
 .lnk-bsky {background: #0085ffc0;}
 .lnk-bsky:hover {background: #0062dcc0;}
@@ -135,3 +121,17 @@ button.lnk {
 /* Ko-fi */
 .lnk-kfi {background: #ff5f5fc0;}
 .lnk-kfi:hover {background: #c42b2bc0;}
+
+/* for the responsive layout thingy */
+@media screen and (min-width:1356px) {
+	.content2 {
+		columns: 2;
+		margin: 12px 0;
+	}
+	#social {margin-top: 0%;}
+}
+@media screen and (max-width:824px) {
+	.lnk {width: 80%;}
+	button.lnk {width: calc(80% + 24px);}
+	.lnk-btns {display: initial;}
+}
