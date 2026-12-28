@@ -15,5 +15,5 @@ h2 {
 	text-align: center
 }
 p {margin-bottom:0;}
-nav li a:hover {color: #cbb;}
-nav li a:active {color: #daa;}
+.desknav *:hover {color: #cbb;}
+.desknav *:active {color: #daa;}

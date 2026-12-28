@@ -62,38 +62,36 @@ header {
 	background: linear-gradient(180deg, rgba(0,0,0,.9) 0%, #00000000 100%);
 	z-index: 100;
 }
-nav ul {
+nav {
 	display: flex;
 	justify-content: space-between;
-	list-style-type: none;
+	align-items: center;
 	margin: auto;
-	padding: 0%;
 	overflow: hidden;
 	font-size: 1.3rem;
 	font-weight: 500;
 	width: calc(87.5% + 15px);
 }
-nav li {float:left;}
-nav li a, nav li button {
+.desknav {display:flex;}
+.desknav * {
 	display: block;
 	color: #fff;
 	text-align: center;
-	padding: 25px 0;
-	margin-left: 30px;
+	padding: 24px 0;
+	margin: 0 15px;
 	text-decoration: none;
 	text-shadow: 0 3px 5px #000000a0;
 	transition: ease-out .25s color;
 }
-nav li a:hover, nav li button:hover {color:#bcb;}
-nav li a:active, nav li button:active {color:#ada;transition: none;}
-.darkbtn button {
+.desknav *:hover {color:#bcb;}
+.desknav *:active {color:#ada;transition:none;}
+.desknav *:last-child {margin-right:0;}
+.darkbtn {
 	padding: 25px 0;
 	margin-left: 30px;
 	filter: drop-shadow(0 3px 5px #000000a0);
 }
-#darkmodeimg {
-	vertical-align: -2px;
-}
+#darkmodeimg {vertical-align: -2px;}
 textarea {
 	font-size: .6rem;
 	background-color: #ffffffa0;
@@ -104,16 +102,15 @@ textarea {
 }
 video, audio {border-radius:10px;}
 
-.logo a {
+#logo {
+	display: block;
 	font-size: 1.5rem;
 	font-weight: 600;
-	padding: 0%;
-	margin: 17px 0 0 0;
+	max-height: 40px;
 }
 .content {
 	background-color: #ffffff80;
 	backdrop-filter: blur(16px);
-	/*text-shadow: 0px 3px 5px #00000060;*/
 	color: #000;
 	border-radius: 10px;
 	padding: 15px;
@@ -179,7 +176,7 @@ details summary {
 	display: block;
 	color: #fff;
 	text-align: center;
-	padding: 22px 0 22px 40px;
+	padding: 22px 20px;
 	margin: 0;
 	text-decoration: none;
 	text-shadow: 0 3px 5px #000;
@@ -257,7 +254,7 @@ footer {
 	.desknav {display:none;}
 	.content {width:initial;margin:0;border-radius:0;}
 	video {max-width:100%;}
-	nav ul {width:95%;}
+	nav {width:95%;}
 	footer {display:initial;text-align:center;}
 	.currentver {text-align:center;margin:15px 0 0 0;width:100%;justify-content:center;}
 	.fakecrdate {text-align:center;margin:15px 0;}
