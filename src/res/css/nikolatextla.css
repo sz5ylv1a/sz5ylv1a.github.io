@@ -15,11 +15,7 @@ body {
 button {
 	padding: 8px 16px;
 	font-size: 1rem;
-	font-family:
-		system-ui,
-		-apple-system,
-		BlinkMacSystemFont,
-		sans-serif;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 button a {
 	color: inherit;

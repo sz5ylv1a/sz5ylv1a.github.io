@@ -2,7 +2,7 @@
 
 body {text-align:center;}
 h3 {font-size:1.3rem;margin: 12px 0%;}
-.content a {color:inherit;}
+main a {color:inherit;}
 .socials-note {
 	margin: 1em 0 0 0;
 	font-style: italic;
@@ -123,7 +123,7 @@ button.lnk {
 
 /* for the responsive layout thingy */
 @media screen and (min-width:1356px) {
-	.content2 {
+	.lnks {
 		columns: 2;
 		margin: 12px 0;
 	}

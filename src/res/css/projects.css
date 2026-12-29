@@ -1,6 +1,6 @@
 @import "style.min.css";
 
-.content a {
+main a {
 	text-decoration: underline;
 }
 .major-project {
