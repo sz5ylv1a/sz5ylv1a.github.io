@@ -8,10 +8,11 @@ These are files that hold together my website, and also hosted here *(for now at
 ---
 
 ## Planned changes
-- [ ] Replace front page video with a different one, as well as adding a new audio clip
-- [ ] Fix that lack of animation in the mobile sidebar
 - [ ] Move images, audio and videos to a CDN
+- [ ] Replace front page video with a different one, as well as adding a new audio clip
+- [ ] Add a blog, regardless if it's off-site or not
+- [ ] Fix that lack of animation in the mobile sidebar
 - [ ] Move away from GitHub for hosting the site and its code
+- [ ] Make a proper implementation of the hardest GD demons page
 - [ ] Make changelog date formats change dynamically based on your browser settings
 - [ ] Randomize art and images in the About page every refresh
-- [ ] Make a proper implementation of the hardest GD demons page
