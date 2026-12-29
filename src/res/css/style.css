@@ -27,11 +27,9 @@ textarea {
 	vertical-align: top;
 }
 a {
-	color: #fff;
+	color: #000;
 	text-decoration: none;
 }
-a :hover {color:#ddd;}
-a :active {color:#aaa;}
 h2 {margin: 0 0 16px 0;text-align: left;}
 /* it's in a class instead of using the element itself because of uBlock Origin's weird design decision of
 turning it into a span element with an obfuscated class name that changes every refresh */
@@ -231,6 +229,9 @@ footer {
 	width: calc(87.5% + 30px);
 	text-shadow: 0 2px 3px #000;
 }
+footer a {color: #fff;}
+a:hover {color:#ddd;}
+a:active {color:#aaa;}
 .currentver {display: inline-flex;}
 .currentver span::before, .currentver span::after {
 	content: "•";
