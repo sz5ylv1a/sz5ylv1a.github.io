@@ -98,7 +98,7 @@ textarea {
 	color: #000;
 	border: 1px solid #ffffffa0;
 	scrollbar-color: #000 transparent;
-	border-radius: 0%;
+	border-radius: 0;
 }
 video, audio {border-radius:10px;}
 
@@ -231,22 +231,16 @@ footer {
 	flex-wrap: wrap;
 	justify-content: space-between;
 	flex: 0 0 auto;
-	margin: auto;
-	width: 87.5%;
+	margin: 12px auto;
+	width: calc(87.5% + 30px);
 	text-shadow: 0 2px 3px #000;
 }
-.currentver {
-	display: inline-flex;
-	margin: 15px 0 15px -15px;
-}
+.currentver {display: inline-flex;}
 .currentver span::before, .currentver span::after {
 	content: "•";
 	padding: 4px;
 }
-.fakecrdate {
-	margin: 15px -15px 15px 0;
-	text-align: right;
-}
+.fakecrdate {text-align: right;}
 
 /* optimizations for mobile view and screens that aren't as wide */
 @media screen and (max-width:824px) {
@@ -256,6 +250,6 @@ footer {
 	video {max-width:100%;}
 	nav {width:95%;}
 	footer {display:initial;text-align:center;}
-	.currentver {text-align:center;margin:15px 0 0 0;width:100%;justify-content:center;}
-	.fakecrdate {text-align:center;margin:15px 0;}
+	.currentver {text-align:center;margin-top:12px;width:100%;justify-content:center;}
+	.fakecrdate {text-align:center;margin:12px 0;}
 }
