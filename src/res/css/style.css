@@ -230,8 +230,8 @@ footer {
 	text-shadow: 0 2px 3px #000;
 }
 footer a {color: #fff;}
-a:hover {color:#ddd;}
-a:active {color:#aaa;}
+footer a:hover {color:#ddd;}
+footer a:active {color:#aaa;}
 .currentver {display: inline-flex;}
 .currentver span::before, .currentver span::after {
 	content: "•";
